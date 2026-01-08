@@ -1,0 +1,8 @@
+{
+  "name": "APP ẢNH DOANH NHÂN - PROFESSIONAL PORTRAIT",
+  "description": "Tạo ảnh chân dung doanh nhân sang trọng, chuyên nghiệp và đẳng cấp với công nghệ AI tiên tiến.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
